@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>블렌더 90일 계획표 (2026.12.03 ~ 2027.03.02)</title>
+<style>
+  :root { --bg:#f7f6f2; --card:#fff; --ink:#222; --sub:#666; --line:#e2dfd6; --accent:#e87d0d; --soft:#fff3e4; --ok:#2f7d4f; --no:#b23b3b; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif; line-height:1.65; }
+  main { max-width:1040px; margin:0 auto; padding:40px 20px 80px; }
+  h1 { font-size:28px; margin:0 0 6px; }
+  h2 { font-size:20px; margin:44px 0 12px; padding-left:10px; border-left:4px solid var(--accent); }
+  .sub { color:var(--sub); margin:0 0 20px; }
+  .say { background:var(--soft); border-radius:10px; padding:16px 20px; margin:16px 0; }
+  .say b { color:var(--accent); }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:12px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; }
+  .card h3 { margin:0 0 6px; font-size:16px; }
+  .card p { margin:0; font-size:14px; color:#444; }
+  table { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--line); border-radius:10px; overflow:hidden; font-size:14px; }
+  th, td { padding:10px 12px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; }
+  th { background:#efece4; font-weight:600; }
+  tr:last-child td { border-bottom:none; }
+  td.wk { font-weight:700; white-space:nowrap; }
+  td.date { white-space:nowrap; color:var(--sub); }
+  td.done { text-align:center; }
+  input[type=checkbox] { width:18px; height:18px; accent-color:var(--accent); }
+  tr.checked td { color:#999; }
+  .tag { display:inline-block; font-size:12px; padding:1px 8px; border-radius:20px; background:#eee; margin-right:4px; }
+  .tag.off { background:#fde2e2; color:var(--no); }
+  ol, ul { padding-left:22px; }
+  li { margin:4px 0; }
+  .must { color:var(--ok); font-weight:700; }
+  .free { color:var(--sub); font-weight:700; }
+  .no li::marker { content:"✕  "; color:var(--no); }
+  .progress { margin:10px 0 0; font-size:14px; color:var(--sub); }
+  .bar { height:8px; background:#e6e2d8; border-radius:4px; overflow:hidden; margin-top:4px; }
+  .bar span { display:block; height:100%; width:0; background:var(--accent); transition:width .2s; }
+  footer { margin-top:48px; font-size:13px; color:var(--sub); }
+  @media print { body { background:#fff; } .say { border:1px solid var(--line); } }
+</style>
+</head>
+<body>
+<main>
+
+<h1>블렌더 90일 계획표</h1>
+<p class="sub">2026.12.03 ~ 2027.03.02 · 블렌더 튜터 버전</p>
+
+<div class="say">
+  <b>자,</b> 여기에는 블렌더·3D랑 이어지는 것만 남겼어요. 목표는 하나예요.
+  <b>90일 뒤에 "제가 직접 만들었고, 처음부터 끝까지 설명할 수 있는" 공장 소품 세트와 언리얼 설비 화면 하나</b>를 갖는 거예요.
+  처음엔 다들 찌그러진 큐브부터 시작해요. 괜찮아요. 매주 하나씩만 끝내면 돼요.
+</div>
+
+<h2>매주 고정 리듬</h2>
+<div class="cards">
+  <div class="card"><h3>평일</h3><p>수업(09:30~18:10) 뒤 저녁 <b>1시간</b>만 작업해요(월~목). 금요일 저녁은 쉬어요.</p></div>
+  <div class="card"><h3>주말</h3><p>하루만 <b>4시간</b> 작업하고, 다른 하루는 쉬어요.</p></div>
+  <div class="card"><h3>질문하기 전에</h3><p>"얻고 싶은 결과 + 기준 세 개"를 첫 줄에 써요. 틀렸을 땐 "다시" 말고 <b>무엇이 틀렸는지</b>를 써요.</p></div>
+  <div class="card"><h3>일요일 밤</h3><p>아래 표에서 그 주 결과물을 확인하고 체크해요.</p></div>
+</div>
+
+<h2>13주 계획</h2>
+<p class="sub">수업 단계는 받은 시간표 기준이에요. 실제 수업은 시간표와 다를 수 있으니 주마다 맞춰서 바꾸세요. 블렌더 실습 주제는 강사(튜터)가 제안하는 순서예요.</p>
+<table id="plan">
+  <thead>
+    <tr><th>주차</th><th>날짜</th><th>수업 단계</th><th>이번 주 블렌더 작업</th><th>주 끝 결과물</th><th>완료</th></tr>
+  </thead>
+  <tbody>
+    <tr><td class="wk">1</td><td class="date">12/3~12/6</td><td>블렌더 기초</td><td>머그컵 하나 모델링. <b>서브디비전 없이</b> 모양을 잡고, 삼각형 수를 확인해요(Overlay → Statistics).</td><td>머그컵 렌더 1장 + 삼각형 수 기록</td><td class="done"><input type="checkbox"></td></tr>
+    <tr><td class="wk">2</td><td class="date">12/7~12/13</td><td>프리비즈</td><td>"책상 위 소품" 과제를 책으로. <b>스케일을 미터로</b> 맞추세요(N 패널 → Item → Dimensions).</td><td>책상 위 소품 세트 렌더</td><td class="done"><input type="checkbox"></td></tr>
+    <tr><td class="wk">3</td><td class="date">12/14~12/20</td><td>프리비즈 → 12/18부터 AI 훈련 모델 전환</td><td>첫 공장 설비: <b>저장 탱크</b> 로우폴리. 엣지 플로우 정리, 불필요한 폴리곤 지우기.</td><td>탱크 메시 + 와이어프레임 캡처</td><td class="done"><input type="checkbox"></td></tr>
+    <tr><td class="wk">4</td><td class="date">12/21~12/27</td><td>AI 훈련 모델 전환 <span class="tag off">12/25 휴강</span></td><td>탱크 UV 펼치기(U → Unwrap). <b>색만 바꿔 재사용</b>할 수 있게 재질 분리.</td><td>UV 캡처 + 색 다른 탱크 2개</td><td class="done"><input type="checkbox"></td></tr>
+    <tr><td class="wk">5</td><td class="date">12/28~1/3</td><td>AI 훈련 모델 전환 <span class="tag off">1/1 휴강</span></td><td><b>컨베이어 벨트</b>: 한 칸만 만들고 Array 모디파이어로 반복. 모디파이어 Apply 순서 지키기.</td><td>컨베이어 모듈 + 이어 붙인 렌더</td><td class="done"><input type="checkbox"></td></tr>
+    <tr><td class="wk">6</td><td class="date">1/4~1/10</td><td>AI 훈련 모델 전환</td><td>하이폴리 → 로우폴리 <b>베이크</b>(탱크 볼트·용접선). 노멀맵은 <b>Non-Color</b>.</td><td>베이크 전후 비교 이미지</td><td class="done"><input type="checkbox"></td></tr>
+    <tr><td class="wk">7</td><td class="date">1/11~1/17</td><td>AI 훈련 모델 전환</td><td>재질·조명·렌더로 공장 코너 한 장면. 따로: 파이썬 가짜 온도 센서 → <b>MQTT 송수신</b> 시작.</td><td>공장 코너 렌더 + 송수신 화면 30초 영상</td><td class="done"><input type="checkbox"></td></tr>
+    <tr><td class="wk">8</td><td class="date">1/18~1/24</td><td>AI 훈련 모델 전환 마무리</td><td>블렌더 → 언리얼 <b>FBX 내보내기</b>. 스케일·피벗·노멀 방향 확인.</td><td>언리얼에서 연 탱크·컨베이어 캡처</td><td class="done"><input type="checkbox"></td></tr>
+    <tr><td class="wk">9</td><td class="date">1/25~1/31</td><td>1/26부터 프리비즈·고정밀 자산</td><td>언리얼 블루프린트가 MQTT 온도 값을 받아 <b>탱크 색을 바꾸게</b> 하기.</td><td>시연 영상 1분 + 저장소</td><td class="done"><input type="checkbox"></td></tr>
+    <tr><td class="wk">10</td><td class="date">2/1~2/7</td><td>프리비즈·고정밀 자산</td><td><b>소품에 이야기 넣기</b>: 공장 바닥 소품 3개(공구, 경고 표지판, 점검표). "이게 왜 여기 있지?"에 답할 수 있게.</td><td>이야기 소품 3개 렌더 + 한 줄 설명</td><td class="done"><input type="checkbox"></td></tr>
+    <tr><td class="wk">11</td><td class="date">2/8~2/14</td><td><span class="tag off">설 휴강 2/8~9</span></td><td>가벼운 주. 아래 <b>피드백 순서</b>로 지금까지 만든 에셋 점검만.</td><td>에셋별 점검표</td><td class="done"><input type="checkbox"></td></tr>
+    <tr><td class="wk">12</td><td class="date">2/15~2/21</td><td>프리비즈·고정밀 자산</td><td>포트폴리오 한 페이지: 렌더, 와이어프레임, 시연 영상 링크 모으기.</td><td>포트폴리오 URL</td><td class="done"><input type="checkbox"></td></tr>
+    <tr><td class="wk">13</td><td class="date">2/22~3/2</td><td>2/26부터 티저</td><td>90일 점검. 완성 에셋 목록과 "AI 없이 설명할 수 있는 것" 목록 만들기.</td><td>점검표</td><td class="done"><input type="checkbox"></td></tr>
+  </tbody>
+</table>
+<p class="progress">진행: <span id="count">0</span> / 13주<span class="bar"><span id="fill"></span></span></p>
+
+<h2>작업물 피드백 순서</h2>
+<div class="say">
+  만든 걸 볼 때는 늘 이 순서로 봐요. 외울 때까지 계속 말할 거예요.
+  <ol>
+    <li>실시간용으로 무겁지 않은가</li>
+    <li>토폴로지가 깔끔한가 (엣지 플로우, 불필요한 폴리곤)</li>
+    <li>UV가 정리됐고 재사용할 수 있는가</li>
+    <li>스케일이 맞는가 (블렌더 단위는 미터, 캐릭터 키 기준)</li>
+    <li>소품에 이야기가 있는가</li>
+  </ol>
+</div>
+
+<h2>반드시 지킬 것 / 자유로운 것</h2>
+<div class="cards">
+  <div class="card"><h3 class="must">반드시</h3>
+    <ul>
+      <li>노멀맵 등 데이터 텍스처는 Non-Color</li>
+      <li>모디파이어 Apply 순서</li>
+      <li>자주 저장하기(Ctrl+S)</li>
+      <li>AI가 만든 이미지·메시·영상은 그대로 쓰지 않기. 직접 다듬은 것만 내 것</li>
+    </ul>
+  </div>
+  <div class="card"><h3 class="free">자유</h3>
+    <ul>
+      <li>단축키로 하든 메뉴로 하든</li>
+      <li>재질 색, 세부 모양</li>
+    </ul>
+  </div>
+</div>
+
+<h2>수업 시간을 내 목표로 바꾸는 질문</h2>
+<div class="say">
+  수업에서 배운 걸 바로 공장 설비에 붙여 보세요. 이렇게 물어보면 돼요.<br>
+  <b>"오늘 블렌더 수업에서 배운 걸 컨베이어 모델에 적용하려면 내가 무엇을 더 해야 해?"</b><br>
+  강사가 "하고 싶은 걸 만들라"고 했으니까, 실습 대상을 탱크·컨베이어로 바꿔도 돼요.
+</div>
+
+<h2>90일 동안 하지 않을 것</h2>
+<ul class="no">
+  <li>3D·게임 TA 쪽 새 과정·툴 탐색</li>
+  <li>AI가 만든 학습 교재·커리큘럼 새로 만들기</li>
+  <li>AI가 생성한 영상을 내 작업으로 올리기</li>
+</ul>
+
+<div class="say"><b>자,</b> 오늘은 1주차 머그컵 하나만 만들어 보세요. 모르면 바로 물어보세요. 질문 많이 하는 분이 제일 빨리 늘어요.</div>
+
+</main>
+<script>
+  const boxes = document.querySelectorAll('#plan input[type=checkbox]');
+  function update() {
+    let n = 0;
+    boxes.forEach(b => { b.closest('tr').classList.toggle('checked', b.checked); if (b.checked) n++; });
+    document.getElementById('count').textContent = n;
+    document.getElementById('fill').style.width = (n / boxes.length * 100) + '%';
+    try { localStorage.setItem('blender90', JSON.stringify([...boxes].map(b => b.checked))); } catch (e) {}
+  }
+  try {
+    const saved = JSON.parse(localStorage.getItem('blender90') || '[]');
+    boxes.forEach((b, i) => { b.checked = !!saved[i]; });
+  } catch (e) {}
+  boxes.forEach(b => b.addEventListener('change', update));
+  update();
+</script>
+</body>
+</html>
